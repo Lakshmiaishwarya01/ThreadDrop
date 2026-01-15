@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1a1a1a;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-soft-primary {
+  background-color: #e7f1ff;
+}
+
+/* Hero Section Styling */
+.hero-section {
+  min-height: 85vh;
+  padding: 80px 0;
+  background: radial-gradient(circle at top right, #f8f9fa, #ffffff);
+}
+
+.hero-img-container {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.hero-img-container:hover {
+  transform: translateY(-10px);
+}
+
+.floating-card {
+  position: absolute;
+  bottom: 30px;
+  left: -20px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Product Cards */
+.product-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-img-wrapper img {
+  transition: transform 0.5s ease;
+}
+
+.btn-add-cart {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 0.3s ease;
+  background: white;
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+
+.product-card:hover .product-img-wrapper img {
+  transform: scale(1.05);
+}
+
+.product-card:hover .btn-add-cart {
+  bottom: 20px;
+}
+
+/* Custom Primary Button */
+.btn-primary {
+  background: #000;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #333;
+  transform: scale(1.02);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}

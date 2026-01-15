@@ -1,0 +1,74 @@
+.showcase-container {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  scrollbar-width: none; /* Firefox */
+}
+
+.showcase-container::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.showcase-wrapper {
+  display: flex;
+  align-items: flex-end;
+  min-width: max-content;
+  padding: 0 10%;
+}
+
+.model-item {
+  position: relative;
+  transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.model-img {
+  height: 600px; /* Adjust to fit your screen height */
+  width: auto;
+  object-fit: contain; /* Ensures the model isn't stretched */
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.model-item:hover .model-img {
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* Hotspot & Tooltip */
+.hotspot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  background: #333;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  width: 140px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 6px;
+  position: absolute;
+  z-index: 1;
+  bottom: 150%; 
+  left: 50%;
+  margin-left: -70px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hotspot:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}

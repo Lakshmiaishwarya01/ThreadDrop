@@ -1,0 +1,22 @@
+{
+  "showcase": [
+    {
+      "id": 1,
+      "img": "/assets/showcase/model1.avif",
+      "label": "Streetwear Set",
+      "price": "$85"
+    },
+    {
+      "id": 2,
+      "img": "/assets/showcase/model2.avif",
+      "label": "Heavy Polo",
+      "price": "$45"
+    },
+    {
+      "id": 3,
+      "img": "/assets/showcase/model3.avif",
+      "label": "Desert Trench",
+      "price": "$120"
+    }
+  ]
+}
